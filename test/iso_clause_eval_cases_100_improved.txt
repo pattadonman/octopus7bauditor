@@ -1,0 +1,1499 @@
+=== CASE CLAUSE-EVAL-0001 ===
+Language: th
+Industry: Food
+Source Type: record_review
+Process Area: Performance Evaluation
+
+Audit Finding:
+- ทบทวนรายงาน KPI ของแผนกผลิตไตรมาส 3/2567 พบว่ามีการติดตามแนวโน้มอัตราของเสียและกำหนดแผนปรับปรุง แต่ยังไม่มีการวิเคราะห์สาเหตุหลักและการกำหนดเป้าหมายระยะยาวที่ชัดเจน มีเพียงแผนแก้ไขระยะสั้นเท่านั้น
+Audit Evidence:
+- ตรวจสอบรายงาน KPI ไตรมาส 2-3/2567 และรายงานการประชุมทบทวนผลการดำเนินงาน
+- ทบทวนแผนปรับปรุงคุณภาพและบันทึกการติดตามผลการดำเนินการ
+- สัมภาษณ์ผู้จัดการฝ่ายผลิตเกี่ยวกับกระบวนการวิเคราะห์และปรับปรุง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0002 ===
+Language: th
+Industry: Automotive
+Source Type: process_observation
+Process Area: Support
+
+Audit Finding:
+- จากการตรวจสอบเวิร์กอินสตรักชัน WI-PR-045 Rev.3 ที่จุดงานประกอบชิ้นส่วนเครื่องยนต์ พบว่าเอกสารบนหน้างานเป็น Rev.2 (วันที่ 15/03/2567) แต่ระบบ Document Control ได้ออก Rev.3 (วันที่ 22/05/2567) แล้ว พนักงานยืนยันว่าปฏิบัติตาม Rev.2 ที่มีอยู่ และหัวหน้างานไม่ทราบว่ามีการเปลี่ยนแปลงเอกสารแล้ว
+Audit Evidence:
+- ตรวจสอบเอกสาร WI-PR-045 ณ จุดงานประกอบ (Station A-07) และเปรียบเทียบกับระบบ Document Control
+- สัมภาษณ์พนักงานประกอบและหัวหน้าหน่วย Shift A เกี่ยวกับการรับทราบการเปลี่ยนแปลงเอกสาร
+- ตรวจสอบ Distribution Log และบันทึกการถอนเอกสารล้าสมัย
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0003 ===
+Language: th
+Industry: Healthcare
+Source Type: document
+Process Area: Support
+
+Audit Finding:
+- จากการสุ่มตรวจเอกสาร Standard Operating Procedure ที่ห้องเก็บยา พบ SOP-PH-021 "การจัดเก็บยาที่ต้องควบคุมอุณหภูมิ" ที่หน้างานเป็น Rev.4 ขณะที่ระบบ Document Management ระบุว่าเป็น Rev.5 ซึ่งมีการปรับปรุงขั้นตอนการบันทึกอุณหภูมิ อีกทั้งไม่พบตราประทับ "Controlled Copy" บนเอกสารที่พบ
+Audit Evidence:
+- ตรวจสอบเอกสาร SOP ณ ห้องเก็บยา Floor 3 และเปรียบเทียบกับระบบ DMS
+- สัมภาษณ์เภสัชกรและหัวหน้าหน่วยเภสัชกรรมเกี่ยวกับการควบคุมเอกสาร
+- ทบทวน Master List of Controlled Documents และ Distribution Record
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0004 ===
+Language: th
+Industry: Healthcare
+Source Type: interview
+Process Area: Leadership
+
+Audit Finding:
+- จากการสัมภาษณ์พนักงานใหม่ 3 คน (อายุงาน 2-4 เดือน) ในแผนกการพยาบาล พบว่าทั้ง 3 คนสามารถอธิบายนโยบายคุณภาพและเป้าหมายระดับโรงพยาบาลได้ และมีบันทึกการเข้าร่วมการปฐมนิเทศ แต่ยังไม่สามารถเชื่อมโยงนโยบายคุณภาพกับงานประจำวันของตนเองได้ชัดเจน
+Audit Evidence:
+- สัมภาษณ์พนักงานใหม่แผนกการพยาบาล 3 คน เกี่ยวกับความเข้าใจนโยบายคุณภาพ
+- ตรวจสอบบันทึกการปฐมนิเทศพนักงานใหม่และเอกสารแจกจ่าย
+- ทบทวนคู่มือพนักงานและสื่อสารนโยบายคุณภาพที่ติดประกาศ
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0005 ===
+Language: en
+Industry: Construction
+Source Type: document
+Process Area: Support
+
+Audit Finding:
+- Review of work instruction WI-WELD-012 Rev.6 "Structural Steel Welding Procedure" at welding station B-3 shows the document on-site is Rev.5 dated 12-Mar-2024, while the Document Control system indicates Rev.6 dated 15-Sep-2024 is current. The Rev.6 includes critical changes to preheat temperature requirements. Welders confirmed they are following Rev.5, and the foreman was unaware of the revision.
+Audit Evidence:
+- Verified work instruction WI-WELD-012 at welding station B-3 against Document Control records
+- Interviewed 2 welders and the welding supervisor about document revision awareness
+- Checked Document Distribution Log and obsolete document withdrawal records
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0006 ===
+Language: en
+Industry: Logistics
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- Review of 25 shipment release records from October 2024 shows comprehensive verification against acceptance criteria prior to dispatch. Each record includes pre-shipment inspection checklist completion, quality approval signatures, and customer specification compliance verification. However, 3 records (12%) show incomplete documentation of special handling requirements for temperature-sensitive items.
+Audit Evidence:
+- Reviewed shipment release records and certificates of conformance for October 2024
+- Checked pre-shipment inspection checklists and quality approval documentation
+- Interviewed warehouse supervisor about release verification procedures
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0007 ===
+Language: th
+Industry: Healthcare
+Source Type: document
+Process Area: Context
+
+Audit Finding:
+- จากการทบทวนเอกสารการประเมินความเสี่ยง "Risk Assessment - Medication Administration Process" ฉบับล่าสุด (มกราคม 2567) พบว่ามีการทบทวนตามกำหนดปีละครั้ง แต่เมื่อเดือนมิถุนายน 2567 มีการเปลี่ยนแปลงระบบ Barcode Medication Administration แบบใหม่ ซึ่งส่งผลกระทบต่อกระบวนการจ่ายยาอย่างมีนัยสำคัญ แต่ไม่พบบันทึกการทบทวนความเสี่ยงเพิ่มเติม
+Audit Evidence:
+- ตรวจสอบเอกสาร Risk Register และ Risk Assessment ของกระบวนการจ่ายยา
+- ทบทวนบันทึกการประชุม Change Control Board เดือน มิ.ย. 2567
+- สัมภาษณ์หัวหน้าฝ่าย Quality & Risk Management เกี่ยวกับกระบวนการทบทวนความเสี่ยง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0008 ===
+Language: th
+Industry: Automotive
+Source Type: process_observation
+Process Area: Support
+
+Audit Finding:
+- จากการตรวจสอบ Work Instruction "WI-QC-033 การตรวจสอบมิติชิ้นส่วนเฟืองท้าย" ณ จุดตรวจสอบคุณภาพ QC Station 5 พบว่าเอกสารที่หน้างานเป็น Rev.7 (มีนาคม 2567) แต่ระบบ Document Control แสดง Rev.8 (สิงหาคม 2567) ซึ่งมีการเพิ่มจุดตรวจสอบใหม่ 2 จุด และเปลี่ยนแปลงค่า Tolerance นอกจากนี้ เอกสารที่พบไม่มีตราประทับ "Controlled Copy"
+Audit Evidence:
+- เปรียบเทียบเอกสาร WI-QC-033 ที่ QC Station 5 กับระบบ Document Control
+- สัมภาษณ์ QC Inspector 2 คนและ QC Supervisor เกี่ยวกับการรับทราบการแก้ไขเอกสาร
+- ตรวจสอบ Document Distribution Record และ Obsolete Document List
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0009 ===
+Language: th
+Industry: Construction
+Source Type: document
+Process Area: Context
+
+Audit Finding:
+- จากการทบทวนเอกสาร "Risk Assessment - Concrete Pouring in High-rise Building" ฉบับลงวันที่ 15 มกราคม 2567 พบว่ามีการทบทวนตามแผนปีละครั้ง แต่ในเดือนกรกฎาคม 2567 มีการเปลี่ยนแปลงวิธีการทำงานโดยนำเครื่องสูบคอนกรีตรุ่นใหม่ที่มีกำลังสูงขึ้นมาใช้ ซึ่งมีความเสี่ยงในด้านความปลอดภัยและคุณภาพคอนกรีตเพิ่มขึ้น แต่ไม่พบการทบทวนความเสี่ยงเพิ่มเติม
+Audit Evidence:
+- ทบทวนเอกสาร Risk Register และ HIRA ของกระบวนการเทคอนกรีต
+- ตรวจสอบบันทึก MOC (Management of Change) เดือน ก.ค. 2567
+- สัมภาษณ์ Site Engineer และ Safety Officer เกี่ยวกับการทบทวนความเสี่ยง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0010 ===
+Language: en
+Industry: Construction
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- Review of 30 concrete pouring process control logs from Q3 2024 reveals that critical control points (slump test, air content, temperature) are not consistently recorded. 8 out of 30 records (27%) show incomplete temperature readings, and 5 records (17%) lack slump test results prior to pouring. The specification requires all parameters to be verified and recorded before each pour.
+Audit Evidence:
+- Examined concrete pouring logs and quality control checklists for Q3 2024
+- Reviewed field test reports for slump, air content, and temperature measurements
+- Interviewed site engineers and QC technicians about recording procedures
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0011 ===
+Language: th
+Industry: Software
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ตรวจสอบ Test Case Execution Log ของ Sprint 24-28 (เดือน ก.ค.-ก.ย. 2567) จำนวน 45 test cases พบว่า 12 test cases (27%) ไม่มีการบันทึกผลการทดสอบที่จุดคุมวิกฤติ เช่น Security Testing, Performance Testing, และ Data Integrity Check ทั้งที่ในแผน QA Test Plan กำหนดให้บันทึกผลทุกจุด นอกจากนี้ 5 test cases ที่มีผลทดสอบ "Failed" ไม่มีการบันทึกการแก้ไขและ re-test
+Audit Evidence:
+- ทบทวน Test Execution Records และ Test Result Summary ของ Sprint 24-28
+- ตรวจสอบ QA Test Plan และ Test Case Specification documents
+- สัมภาษณ์ QA Lead และ Test Engineer เกี่ยวกับขั้นตอนการบันทึกผลการทดสอบ
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0012 ===
+Language: th
+Industry: Food
+Source Type: record_review
+Process Area: Performance Evaluation
+
+Audit Finding:
+- ทบทวนรายงาน KPI ของแผนกผลิตน้ำผลไม้ ไตรมาส 2/2567 พบว่ามีการติดตามแนวโน้มอัตราของเสีย (3.2% → 2.8%) และกำหนดแผนการลด waste โดยปรับปรุงกระบวนการล้างขวดและเปลี่ยนอุปกรณ์กรอง มีการกำหนดเป้าหมายลดเหลือ 2.0% ภายในไตรมาส 4/2567 และมอบหมายผู้รับผิดชอบและกำหนดระยะเวลาติดตามผลชัดเจน
+Audit Evidence:
+- ตรวจสอบรายงาน KPI Dashboard ไตรมาส 1-2/2567 และรายงานการประชุม QCC
+- ทบทวน Action Plan "Waste Reduction Project 2024" และ Progress Tracking Sheet
+- สัมภาษณ์ Production Manager เกี่ยวกับการติดตามและปรับปรุงผลการดำเนินงาน
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0013 ===
+Language: th
+Industry: Electronics
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ตรวจสอบ Production Control Log ของสายการผลิต PCB Assembly Line 2 ประจำเดือน ก.ย. 2567 จำนวน 62 shift records พบว่า 18 records (29%) ไม่มีการบันทึกค่า Reflow Temperature Profile ครบทั้ง 3 Zone ที่จุดคุมวิกฤติ และ 9 records (15%) ขาดการบันทึกผลการตรวจ AOI (Automated Optical Inspection) ทั้งที่ Control Plan กำหนดให้บันทึกทุก shift
+Audit Evidence:
+- ทบทวน Production Log และ Process Control Charts ของเดือน ก.ย. 2567
+- ตรวจสอบ Control Plan และ Work Instruction สำหรับสายการผลิต PCB
+- สัมภาษณ์ Production Supervisor และ Line Leader เกี่ยวกับขั้นตอนการบันทึก
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0014 ===
+Language: th
+Industry: Software
+Source Type: document
+Process Area: Planning
+
+Audit Finding:
+- ตรวจสอบเอกสารการออกแบบและการเปลี่ยนแปลง Design Change Request DCR-2024-089 "การเพิ่มฟีเจอร์ Two-Factor Authentication" พบว่ามีการอนุมัติจาก Tech Lead, Security Lead และ Product Owner ครบถ้วนตามลำดับ และมีเอกสาร Impact Analysis ที่ระบุผลกระทบต่อระบบ backend, frontend และ database พร้อมแผนการทดสอบที่ครอบคลุม
+Audit Evidence:
+- ตรวจสอบ DCR-2024-089 และเอกสารแนบทั้งหมด (Design Spec, Impact Analysis, Test Plan)
+- ทบทวน Change Control Board Meeting Minutes วันที่ 15 สิงหาคม 2567
+- สัมภาษณ์ Tech Lead เกี่ยวกับกระบวนการอนุมัติและทวนสอบการเปลี่ยนแปลง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0015 ===
+Language: th
+Industry: Food
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ตรวจสอบ Process Control Log ของสายการผลิตนมพาสเจอร์ไรส์ เดือน ก.ย. 2567 จำนวน 90 batch records พบว่า 22 batches (24%) ไม่มีการบันทึกอุณหภูมิและเวลาในกระบวนการพาสเจอร์ไรส์ครบทั้ง 3 ช่วง (Pre-heating, Holding, Cooling) ซึ่งเป็นจุดควบคุมวิกฤติ (CCP) ตาม HACCP Plan และ 8 batches ที่มีค่าอุณหภูมิต่ำกว่าเกณฑ์ไม่มีบันทึกการแก้ไขและอนุมัติก่อนปล่อย
+Audit Evidence:
+- ทบทวน Batch Production Records และ CCP Monitoring Charts เดือน ก.ย. 2567
+- ตรวจสอบ HACCP Plan และ Process Control Procedure
+- สัมภาษณ์ Production Supervisor และ QA Officer เกี่ยวกับการบันทึกและควบคุม CCP
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0016 ===
+Language: th
+Industry: Logistics
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ทบทวนการควบคุมของผู้ให้บริการขนส่งสินค้าอุณหภูมิควบคุม (Cold Chain) พบว่ามีการประเมินผลผู้ให้บริการ 4 ราย ตามแผนประจำปี 2567 และมีรายงานผลการประเมิน พร้อม CAR (Corrective Action Request) สำหรับข้อบกพร่อง 3 รายการที่พบ และมีการติดตามผลการแก้ไขจนปิด CAR เรียบร้อย อีกทั้งมีการ monitoring อุณหภูมิระหว่างขนส่ง real-time ผ่านระบบ GPS tracking
+Audit Evidence:
+- ตรวจสอบ Supplier Evaluation Report และ Supplier Performance Dashboard ปี 2567
+- ทบทวน CAR และ Follow-up Action Records ของผู้ให้บริการทั้ง 4 ราย
+- สัมภาษณ์ Supply Chain Manager เกี่ยวกับกระบวนการควบคุมและติดตามผู้ให้บริการ
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0017 ===
+Language: en
+Industry: Construction
+Source Type: document
+Process Area: Support
+
+Audit Finding:
+- Review of work instruction WI-CONCRETE-024 "Pre-stressed Concrete Installation" at installation site Area C reveals the on-site document is Rev.4 dated March 2024, while the Document Control system shows Rev.5 dated August 2024 as current. Rev.5 includes critical updates to tensioning sequence and safety requirements. Site supervisor confirmed unawareness of the revision, and workers are following outdated procedures.
+Audit Evidence:
+- Verified WI-CONCRETE-024 at installation site Area C against Document Control records
+- Interviewed site supervisor and 3 workers about document revision awareness
+- Checked Document Distribution Matrix and document issue records
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0018 ===
+Language: en
+Industry: Automotive
+Source Type: interview
+Process Area: Leadership
+
+Audit Finding:
+- Interviews with 5 newly hired production operators (tenure 1-3 months) in the transmission assembly department indicate that all can recite the quality policy and explain department quality objectives. Attendance records for orientation sessions are complete and signed. However, only 2 out of 5 could clearly explain how quality policy relates to their daily tasks, and 3 operators were unclear about their role in achieving quality objectives.
+Audit Evidence:
+- Interviewed 5 production operators about quality policy understanding and application
+- Reviewed new employee orientation records and quality policy communication materials
+- Checked departmental communication boards and quality objective postings
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0019 ===
+Language: th
+Industry: Automotive
+Source Type: record_review
+Process Area: Support
+
+Audit Finding:
+- ทบทวนบันทึกการสอบเทียบเครื่องมือวัดในแผนก QC ของเดือน ก.ย. 2567 พบเครื่องมือวัด 6 รายการ (จากทั้งหมด 28 รายการ) ที่หมดอายุการสอบเทียบแล้ว โดยเครื่อง Coordinate Measuring Machine (CMM) หมดอายุ 45 วัน, Micrometer 3 ตัวหมดอายุ 15-30 วัน, และ Torque Wrench 2 ตัวหมดอายุ 7-12 วัน ทั้งหมดยังคงใช้งานอยู่โดยไม่มีการติดป้าย "Out of Calibration"
+Audit Evidence:
+- ตรวจสอบ Calibration Registry และ Calibration Certificates ของเครื่องมือวัดทั้งหมด
+- สังเกตการณ์ป้ายติดบนเครื่องมือวัดและตรวจสอบสถานะการใช้งานจริง
+- สัมภาษณ์ QC Manager เกี่ยวกับระบบการติดตามกำหนดการสอบเทียบ
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0020 ===
+Language: th
+Industry: Electronics
+Source Type: interview
+Process Area: Support
+
+Audit Finding:
+- จากการสัมภาษณ์พนักงาน PCB Inspection 4 คน (อายุงาน 6-18 เดือน) พบว่าทั้ง 4 คนเข้าร่วมการฝึกอบรม "Visual Inspection Technique" และมี Training Record ครบถ้วน แต่เมื่อถามเกี่ยวกับเกณฑ์การตัดสิน defect types ตาม IPC-A-610 Standard พบว่า 2 คนตอบไม่ถูกต้องในเรื่อง accept/reject criteria สำหรับ solder bridge และ insufficient solder และไม่สามารถหา reference จากเอกสารมาตรฐานได้ทันที
+Audit Evidence:
+- สัมภาษณ์พนักงาน Inspection 4 คนเกี่ยวกับความรู้และทักษะในการตรวจสอบ
+- ทบทวน Training Record และ Competency Assessment Form
+- ตรวจสอบการเข้าถึงเอกสารมาตรฐาน IPC-A-610 ณ จุดปฏิบัติงาน
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0021 ===
+Language: en
+Industry: Healthcare
+Source Type: process_observation
+Process Area: Operation
+
+Audit Finding:
+- Observation of the medication dispensing process in the central pharmacy revealed that 4 out of 10 dispensed prescriptions had product identification labels partially obscured or positioned in a way that made verification difficult. The pharmacy staff confirmed this is a recurring issue during high-volume periods. The SOP requires clear, unobstructed labeling with drug name, strength, quantity, and patient identification.
+Audit Evidence:
+- Observed medication dispensing workflow during morning peak hours (8:00-10:00 AM)
+- Photographed labeling issues on 4 prescription packages (with patient identifiers redacted)
+- Interviewed pharmacy technicians and shift supervisor about labeling procedures
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0022 ===
+Language: th
+Industry: Food
+Source Type: process_observation
+Process Area: Operation
+
+Audit Finding:
+- จากการสังเกตการณ์พื้นที่จัดเก็บวัตถุดิบในห้องเย็น Cold Room 2 (อุณหภูมิ 2-8°C) พบการจัดวางวัตถุดิบที่ชัดเจนโดยแบ่งโซนตามประเภทและวันหมดอายุ มีป้ายระบุชื่อวัตถุดิบ, lot number, วันรับเข้า และวันหมดอายุครบถ้วน ระบบ FIFO ทำงานได้ดีโดยมีการติดสัญลักษณ์สีแยกแต่ละสัปดาห์ และมีเส้นแบ่งโซน quarantine, approved และ rejected อย่างชัดเจน
+Audit Evidence:
+- สังเกตการณ์ Cold Room 2 และถ่ายภาพระบบการจัดเก็บ
+- ตรวจสอบป้ายและฉลากวัตถุดิบ 15 รายการแบบสุ่ม
+- สัมภาษณ์พนักงานคลังและหัวหน้าคลังเกี่ยวกับระบบการจัดการ
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0023 ===
+Language: th
+Industry: Software
+Source Type: complaint
+Process Area: Improvement
+
+Audit Finding:
+- ทบทวน Customer Complaint Log ประจำไตรมาส 3/2567 พบ complaint 15 รายการ โดย 8 รายการเกี่ยวกับ "System Performance Issue" ทั้งหมดได้รับการวิเคราะห์สาเหตุด้วย 5 Whys Analysis และกำหนด Corrective Action แต่พบว่า 5 รายการไม่มีบันทึกการติดตามผลการดำเนินการแก้ไข (Follow-up) และไม่มีการประเมิน Effectiveness ของ Corrective Action ว่าสามารถป้องกันปัญหาซ้ำได้หรือไม่
+Audit Evidence:
+- ทบทวน Complaint Log และ RCA (Root Cause Analysis) Reports ไตรมาส 3/2567
+- ตรวจสอบ CAPA Tracking Sheet และ Effectiveness Review Records
+- สัมภาษณ์ Customer Support Manager เกี่ยวกับกระบวนการติดตามและปิด CAPA
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0024 ===
+Language: en
+Industry: Logistics
+Source Type: record_review
+Process Area: Planning
+
+Audit Finding:
+- Review of 40 shipment planning records for September 2024 shows comprehensive route optimization, vehicle allocation, and delivery scheduling. However, 12 records (30%) lack documentation of contingency plans for potential delays due to traffic, weather, or vehicle breakdown. The Logistics Planning Procedure requires contingency planning for all critical shipments, particularly those involving time-sensitive or temperature-controlled cargo.
+Audit Evidence:
+- Examined shipment planning documents and route schedules for September 2024
+- Reviewed Logistics Planning Procedure and contingency planning requirements
+- Interviewed logistics coordinator and dispatch supervisor about planning process
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0025 ===
+Language: th
+Industry: Automotive
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ตรวจสอบบันทึกการปล่อยสินค้า (Release Record) ของชิ้นส่วน Engine Mounting ประจำเดือน ก.ย. 2567 จำนวน 35 lot พบว่าทุก lot มีหลักฐานการทวนสอบตามเกณฑ์การยอมรับก่อนปล่อยครบถ้วน ได้แก่ การตรวจสอบมิติ 100%, Hardness Test, Surface Finishing, และ Certificate of Analysis จาก Lab นอกจากนี้ทุก lot มีลายเซ็นอนุมัติจาก QA Manager และตรงตาม Customer Specification ทุกประการ
+Audit Evidence:
+- ทบทวน Product Release Records และ CoC (Certificate of Conformance) เดือน ก.ย. 2567
+- ตรวจสอบ Inspection Records, Test Reports และ Lab Certificates
+- สัมภาษณ์ QA Manager เกี่ยวกับกระบวนการอนุมัติการปล่อยสินค้า
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0026 ===
+Language: en
+Industry: Construction
+Source Type: document
+Process Area: Context
+
+Audit Finding:
+- Review of "Risk Assessment - Foundation Work for Building Tower B" dated January 15, 2024 shows annual review was conducted as planned. However, in July 2024, the project changed from pile foundation to raft foundation due to soil condition findings, which significantly impacts construction methodology, timeline, and safety risks. No updated risk assessment or addendum was found despite this major process change.
+Audit Evidence:
+- Examined Risk Register and Risk Assessment documents for Tower B foundation work
+- Reviewed Change Order CO-2024-047 and Engineering Review dated July 2024
+- Interviewed Project Engineer and Safety Officer about risk review procedures
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0027 ===
+Language: th
+Industry: Healthcare
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ทบทวนบันทึกการปฏิบัติงานของหอผู้ป่วย ICU ประจำเดือน ก.ย. 2567 จำนวน 180 patient records พบว่า 23 records (13%) ไม่มีการบันทึกค่า Vital Signs (BP, HR, RR, SpO2) ครบทุก 2 ชั่วโมงตามที่ Nursing Protocol กำหนดสำหรับผู้ป่วยวิกฤติ และ 8 records ที่มีค่า Vital Signs ผิดปกติไม่มีบันทึกการแจ้งแพทย์และการดำเนินการแก้ไขทันที
+Audit Evidence:
+- ทบทวน Patient Care Records และ Vital Signs Flow Sheets เดือน ก.ย. 2567
+- ตรวจสอบ ICU Nursing Protocol และ Critical Care Guidelines
+- สัมภาษณ์ Head Nurse ICU เกี่ยวกับกระบวนการบันทึกและ escalation
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0028 ===
+Language: th
+Industry: Electronics
+Source Type: kpi
+Process Area: Performance Evaluation
+
+Audit Finding:
+- ทบทวนรายงาน KPI ของแผนก SMT (Surface Mount Technology) ไตรมาส 2-3/2567 พบว่ามีการติดตามแนวโน้ม First Pass Yield (91.5% → 89.2%) พร้อมการระบุสาเหตุหลัก 3 อันดับแรกคือ Component Placement Error, Solder Joint Defect และ Component Shortage และมีแผนการปรับปรุงที่ชัดเจน 5 ข้อ พร้อมระยะเวลาและผู้รับผิดชอบ เป้าหมายยก FPY กลับไปที่ 95% ภายใน Q4/2567
+Audit Evidence:
+- ตรวจสอบ KPI Dashboard และ Monthly Performance Reports Q2-Q3/2567
+- ทบทวน Quality Improvement Action Plans และ Pareto Analysis Charts
+- สัมภาษณ์ SMT Manager เกี่ยวกับการวิเคราะห์และกำหนดแผนปรับปรุง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0029 ===
+Language: en
+Industry: Food
+Source Type: process_observation
+Process Area: Support
+
+Audit Finding:
+- During observation of the filling and packaging line for juice products, noted that 3 out of 7 workers were unable to locate the current version of WI-PACK-012 "Aseptic Filling Procedure" at their workstations. One workstation had Rev.3 (superseded 6 months ago), another had no document at all, and the third worker admitted to memorizing steps without reference. The Document Control system shows Rev.5 is current. This poses significant food safety risks.
+Audit Evidence:
+- Observed document availability at 7 workstations on the filling line
+- Verified document versions against Document Control system records
+- Interviewed line supervisor and document controller about distribution procedures
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0030 ===
+Language: th
+Industry: Software
+Source Type: document
+Process Area: Support
+
+Audit Finding:
+- จากการตรวจสอบบันทึกการฝึกอบรม "Secure Coding Practice" สำหรับทีม Development พบว่ามีการอบรม 15 คน เมื่อเดือน มิ.ย. 2567 มี Training Record และ Sign-in Sheet ครบถ้วน แต่ไม่พบการประเมินความรู้หลังการอบรม (Post-training Assessment) และไม่มีบันทึกการประเมินประสิทธิผลของการฝึกอบรม (Training Effectiveness Evaluation) ว่าสามารถนำไปใช้งานจริงได้หรือไม่
+Audit Evidence:
+- ทบทวน Training Records และ Training Attendance Sheets ปี 2567
+- ตรวจสอบ Training Procedure และ Competency Assessment Requirements
+- สัมภาษณ์ HR Manager และ Development Manager เกี่ยวกับกระบวนการประเมินผล
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0031 ===
+Language: th
+Industry: Logistics
+Source Type: interview
+Process Area: Planning
+
+Audit Finding:
+- จากการสัมภาษณ์ Warehouse Manager และ Dispatch Coordinator เกี่ยวกับการวางแผน delivery route สำหรับสินค้าอุณหภูมิควบคุม พบว่ามีการวางแผนเส้นทาง vehicle allocation และ delivery schedule อย่างละเอียด แต่ไม่มีการจัดทำแผนสำรอง (Contingency Plan) กรณีเกิดเหตุขัดข้อง เช่น รถเสีย, ติดรถหนัก, อุณหภูมิในตู้ไม่เป็นไปตามเกณฑ์ โดยเฉพาะสินค้าที่มีความอ่อนไหวด้านเวลาและอุณหภูมิ
+Audit Evidence:
+- สัมภาษณ์ Warehouse Manager และ Dispatch Coordinator 2 คน
+- ทบทวน Delivery Planning Procedure และ Route Optimization Guidelines
+- ตรวจสอบตัวอย่าง Delivery Plans จำนวน 10 shipments
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0032 ===
+Language: en
+Industry: Automotive
+Source Type: document
+Process Area: Planning
+
+Audit Finding:
+- Review of Engineering Change Request ECR-2024-156 "Modification to Fuel Pump Bracket Design" shows complete documentation including design specifications, impact analysis on adjacent components, verification test plan, and tooling change requirements. All required approvals from Design Engineering, Manufacturing Engineering, and Quality Engineering are documented with signatures and dates. Implementation timeline and resource allocation are clearly defined.
+Audit Evidence:
+- Examined ECR-2024-156 documentation package and all attachments
+- Reviewed Engineering Change Control Board meeting minutes dated September 12, 2024
+- Interviewed Design Engineer and Manufacturing Engineer about change control process
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0033 ===
+Language: th
+Industry: Healthcare
+Source Type: complaint
+Process Area: Improvement
+
+Audit Finding:
+- ทบทวน Patient Complaint Log ไตรมาส 3/2567 พบข้อร้องเรียน 22 รายการ โดย 9 รายการเกี่ยวกับ "Waiting Time for Lab Results" ทั้ง 9 รายการได้รับการวิเคราะห์สาเหตุด้วย Fishbone Diagram และกำหนด CAPA แต่พบว่า 4 รายการไม่มีการติดตามผลการดำเนินการแก้ไข และ 3 รายการไม่มีการประเมิน Effectiveness ของ CAPA ว่าสามารถลดเวลารอผลได้หรือไม่ ทั้งที่กำหนดให้ติดตามภายใน 30 วัน
+Audit Evidence:
+- ทบทวน Complaint Records และ RCA Reports ไตรมาส 3/2567
+- ตรวจสอบ CAPA Tracking Log และ Effectiveness Review Forms
+- สัมภาษณ์ Quality Manager เกี่ยวกับกระบวนการจัดการข้อร้องเรียน
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0034 ===
+Language: en
+Industry: Construction
+Source Type: process_observation
+Process Area: Operation
+
+Audit Finding:
+- Observation of steel reinforcement installation at Tower B foundation site shows workers following proper procedures for rebar spacing, tying, and placement. However, concrete cover verification was inconsistent - only 6 out of 12 observed sections had plastic spacers properly installed to ensure minimum cover requirements. Site engineer confirmed spacers are sometimes missed during high-volume installation periods. This affects structural integrity and corrosion protection.
+Audit Evidence:
+- Observed rebar installation activities at Tower B foundation for 2 hours
+- Checked concrete cover at 12 random sections using cover meter
+- Interviewed site engineer and rebar foreman about installation procedures
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0035 ===
+Language: th
+Industry: Food
+Source Type: risk_register
+Process Area: Context
+
+Audit Finding:
+- จากการทบทวนเอกสาร "Risk Assessment - High Speed Bottling Line 3" ฉบับลงวันที่ 20 กุมภาพันธ์ 2567 พบว่ามีการทบทวนตามแผนปีละครั้ง แต่ในเดือนสิงหาคม 2567 มีการติดตั้ง Automatic Cap Inspection System ใหม่ที่มีผลต่อความเร็วการผลิต คุณภาพผลิตภัณฑ์ และความปลอดภัย แต่ไม่พบการทบทวนความเสี่ยงหรือ HIRA เพิ่มเติมหลังการเปลี่ยนแปลงนี้
+Audit Evidence:
+- ตรวจสอบ Risk Register และ HIRA documents ของ Bottling Line 3
+- ทบทวน MOC Form MOC-2024-082 และ Installation Report เดือน ส.ค. 2567
+- สัมภาษณ์ Production Manager และ EHS Officer เกี่ยวกับการทบทวนความเสี่ยง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0036 ===
+Language: th
+Industry: Electronics
+Source Type: interview
+Process Area: Support
+
+Audit Finding:
+- จากการสัมภาษณ์ Technician ที่ทำงาน Reflow Oven 3 คน พบว่าทั้ง 3 คนเข้าร่วมการอบรม "Reflow Process Control" เมื่อ 8 เดือนที่แล้ว มี Training Record ครบ แต่เมื่อสุ่มถามเกี่ยวกับการตั้งค่า Temperature Profile และการแก้ไขเมื่อเกิด defect (Tombstone, Cold Solder Joint) พบว่า 2 คนตอบไม่ชัดเจนและไม่สามารถอ้างอิงจากเอกสาร Process Parameter Sheet ได้อย่างถูกต้อง
+Audit Evidence:
+- สัมภาษณ์ Technician 3 คนเกี่ยวกับความรู้และทักษะการควบคุม Reflow Process
+- ทบทวน Training Records และ Skill Matrix
+- ตรวจสอบ Process Parameter Sheets และความพร้อมใช้งาน ณ จุดปฏิบัติงาน
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0037 ===
+Language: en
+Industry: Software
+Source Type: kpi
+Process Area: Performance Evaluation
+
+Audit Finding:
+- Review of Development Team KPI Dashboard for Q2-Q3 2024 shows tracking of Code Quality Metrics (Code Coverage: 78% → 82%, Bug Density: 3.2 → 2.9 per KLOC) with clear identification of top 3 issue categories: Null Pointer Exceptions, Memory Leaks, and API Integration Errors. A 6-point improvement plan is defined with timelines and responsible persons, targeting 90% code coverage and <2.0 bug density by Q4 2024.
+Audit Evidence:
+- Reviewed KPI Dashboard and Quarterly Performance Reports for Q2-Q3 2024
+- Examined Quality Improvement Action Plans and Root Cause Analysis reports
+- Interviewed Development Manager about performance analysis and improvement planning
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0038 ===
+Language: th
+Industry: Logistics
+Source Type: process_observation
+Process Area: Operation
+
+Audit Finding:
+- จากการสังเกตการณ์พื้นที่คลังสินค้า Cold Storage Zone A (อุณหภูมิ -18°C ถึง -22°C) พบการจัดเก็บที่เป็นระเบียบด้วยระบบโซนและชั้นที่ชัดเจน มีป้ายระบุสินค้า lot number, receiving date และ expiry date ครบถ้วน ระบบ FEFO (First Expire First Out) ทำงานได้ดีโดยมีการจัดเรียงตามวันหมดอายุ มีการแบ่งโซน Hold, Approved, Rejected อย่างชัดเจนด้วยเส้นสีและป้ายคำเตือน
+Audit Evidence:
+- สังเกตการณ์ Cold Storage Zone A และถ่ายภาพระบบการจัดเก็บ
+- สุ่มตรวจสอบป้ายและฉลากสินค้า 20 pallet
+- สัมภาษณ์ Warehouse Supervisor เกี่ยวกับระบบ FEFO และการจัดการสินค้า
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0039 ===
+Language: th
+Industry: Automotive
+Source Type: document
+Process Area: Context
+
+Audit Finding:
+- จากการทบทวนเอกสาร "Risk Assessment - Robotic Welding Cell Station 5" ฉบับลงวันที่ 10 มกราคม 2567 พบว่ามีการทบทวนตามแผนปีละครั้ง แต่ในเดือนกรกฎาคม 2567 มีการเพิ่มหุ่นยนต์เชื่อมเบอร์ 4 ที่มีกำลังการผลิตและความเร็วสูงกว่าเดิม ซึ่งส่งผลกระทบต่อความปลอดภัย คุณภาพรอยเชื่อม และการใช้พลังงาน แต่ไม่พบการทบทวน HIRA หรือ Risk Assessment เพิ่มเติม
+Audit Evidence:
+- ตรวจสอบ Risk Register และ HIRA ของ Welding Cell Station 5
+- ทบทวน MOC Form MOC-2024-095 และ Equipment Installation Records ก.ค. 2567
+- สัมภาษณ์ Production Engineering Manager เกี่ยวกับการทบทวนความเสี่ยง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0040 ===
+Language: en
+Industry: Healthcare
+Source Type: record_review
+Process Area: Support
+
+Audit Finding:
+- Review of calibration records for medical equipment in Radiology Department for September 2024 reveals 5 out of 18 instruments are past their calibration due dates: X-Ray Machine #2 (overdue 38 days), CT Scanner #1 (overdue 22 days), Ultrasound units #3 and #5 (overdue 15 and 19 days), and Blood Pressure Monitor #12 (overdue 7 days). All equipment continues to be used without "Out of Calibration" labels or alternative verification procedures.
+Audit Evidence:
+- Examined Calibration Registry and Calibration Certificates for all medical equipment
+- Observed calibration status labels on equipment and verified against registry
+- Interviewed Radiology Manager and Biomedical Engineer about calibration tracking
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0041 ===
+Language: th
+Industry: Construction
+Source Type: complaint
+Process Area: Improvement
+
+Audit Finding:
+- ทบทวน Owner Complaint Log ไตรมาส 3/2567 พบข้อร้องเรียน 18 รายการ โดย 7 รายการเกี่ยวกับ "Concrete Surface Defects" ทั้ง 7 รายการได้รับการวิเคราะห์สาเหตุด้วย 5 Whys และกำหนด CAPA แต่พบว่า 3 รายการไม่มีบันทึกการติดตามผล Follow-up และ 2 รายการไม่มีการประเมิน Effectiveness ของ CAPA ว่าสามารถป้องกันปัญหาซ้ำได้หรือไม่ ทั้งที่กำหนดให้ติดตามภายใน 45 วัน
+Audit Evidence:
+- ทบทวน Complaint Records และ Root Cause Analysis Reports ไตรมาส 3/2567
+- ตรวจสอบ CAPA Tracking Matrix และ Closure Documentation
+- สัมภาษณ์ QC Manager เกี่ยวกับกระบวนการปิด CAPA
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0042 ===
+Language: th
+Industry: Food
+Source Type: document
+Process Area: Support
+
+Audit Finding:
+- จากการตรวจเอกสารที่จุดปฏิบัติงาน Pasteurization Line 2 พบว่า "SOP-PR-018 การควบคุมกระบวนการพาสเจอร์ไรส์" ที่หน้างานเป็น Rev.5 วันที่ 10 มี.ค. 2567 แต่ระบบ Document Control แสดง Rev.6 วันที่ 15 ก.ย. 2567 ซึ่งมีการปรับปรุงช่วงอุณหภูมิและระยะเวลา Holding Time พนักงานยืนยันว่ายังปฏิบัติตาม Rev.5 และหัวหน้ากะไม่ทราบว่ามีการแก้ไขเอกสาร
+Audit Evidence:
+- ตรวจสอบเอกสาร SOP-PR-018 ณ Pasteurization Line 2 และเปรียบเทียบกับ DMS
+- สัมภาษณ์พนักงานควบคุมกระบวนการ 2 คนและหัวหน้ากะ
+- ทบทวน Document Distribution Record และ Acknowledgment Forms
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0043 ===
+Language: en
+Industry: Electronics
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- Review of 50 Final Quality Inspection (FQI) records for finished PCB assemblies from September 2024 shows that 14 records (28%) lack complete documentation of critical test results including Functional Test, In-Circuit Test (ICT), and Automated Optical Inspection (AOI). 6 records show "PASS" results without supporting test data, and 8 records are missing ICT test files. The Quality Control Plan requires all test results to be recorded and attached for each batch.
+Audit Evidence:
+- Examined FQI Records and Test Reports for 50 batches from September 2024
+- Reviewed Quality Control Plan and Inspection Instruction requirements
+- Interviewed QC Supervisor about inspection and documentation procedures
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0044 ===
+Language: th
+Industry: Software
+Source Type: kpi
+Process Area: Improvement
+
+Audit Finding:
+- ทบทวน Customer Support Ticket Log ไตรมาส 3/2567 พบ ticket 28 รายการที่ถูก escalate เป็น Priority 1 (Critical) โดย 11 รายการเกี่ยวกับ "Database Connection Timeout" ทั้ง 11 รายการได้รับการวิเคราะห์สาเหตุด้วย RCA และกำหนด Corrective Action แต่พบว่า 4 รายการไม่มีบันทึกการติดตามผลการแก้ไข และ 3 รายการไม่มีการ Verify Effectiveness ว่าสามารถแก้ไขปัญหาได้ถาวรหรือไม่
+Audit Evidence:
+- ทบทวน Support Ticket Log และ Incident Reports ไตรมาส 3/2567
+- ตรวจสอบ CAPA Documents และ Follow-up Records
+- สัมภาษณ์ Customer Success Manager เกี่ยวกับกระบวนการปิด CAPA
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0045 ===
+Language: th
+Industry: Logistics
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ทบทวนการควบคุมผู้ให้บริการขนส่งสินค้าอันตราย (Hazmat) 3 ราย พบว่ามีการประเมินผลประจำปี 2567 ครบทั้ง 3 ราย มีรายงานผลการประเมินและ Supplier Score Card พร้อม CAR สำหรับข้อบกพร่อง 5 รายการที่พบ มีการติดตามผลการแก้ไขและ Verification on-site จนปิด CAR เรียบร้อย นอกจากนี้มีการ monitoring GPS และ documentation ระหว่างขนส่ง real-time ตาม DOT regulations
+Audit Evidence:
+- ตรวจสอบ Supplier Evaluation Reports และ Performance Scorecards ปี 2567
+- ทบทวน CAR และ Verification Records ของผู้ให้บริการทั้ง 3 ราย
+- สัมภาษณ์ Compliance Manager เกี่ยวกับการควบคุมผู้ให้บริการขนส่ง Hazmat
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0046 ===
+Language: en
+Industry: Automotive
+Source Type: process_observation
+Process Area: Operation
+
+Audit Finding:
+- Observation of transmission assembly process at Line 3 shows workers properly following torque specifications and sequence for critical fasteners. However, 4 out of 9 observed assemblies had torque verification records with incomplete documentation - missing torque values for 2-3 fasteners per assembly, or no technician signature. The Work Instruction requires all critical torque points to be verified and recorded with operator signature for traceability.
+Audit Evidence:
+- Observed assembly operations at Line 3 for 2.5 hours
+- Reviewed 9 torque verification records from morning shift
+- Interviewed assembly operators and line supervisor about recording procedures
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0047 ===
+Language: th
+Industry: Healthcare
+Source Type: interview
+Process Area: Leadership
+
+Audit Finding:
+- จากการสัมภาษณ์พนักงานใหม่ 4 คน (อายุงาน 2-5 เดือน) ในแผนกเภสัชกรรม พบว่าทั้ง 4 คนสามารถท่อง Quality Policy "Patient Safety First, Quality Excellence Always" ได้ และมีบันทึกการเข้าอบรมปฐมนิเทศครบถ้วน แต่เมื่อถามเกี่ยวกับการนำ Quality Policy ไปใช้ในงานประจำวัน พบว่าเพียง 1 คนเท่านั้นที่อธิบายได้ชัดเจนว่าเชื่อมโยงกับงานของตนอย่างไร
+Audit Evidence:
+- สัมภาษณ์พนักงานใหม่แผนกเภสัชกรรม 4 คนเกี่ยวกับความเข้าใจ Quality Policy
+- ทบทวน New Employee Orientation Records และ Training Attendance Sheets
+- ตรวจสอบ Quality Policy Communication Materials ที่แผนก
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0048 ===
+Language: en
+Industry: Construction
+Source Type: record_review
+Process Area: Support
+
+Audit Finding:
+- Review of training records for scaffolding installation crew (8 workers) shows all personnel attended "Advanced Scaffolding Safety" training in June 2024, with complete attendance records and training certificates. However, post-training competency assessments are missing for 5 workers, and there is no documentation of on-site practical evaluation or effectiveness verification to confirm workers can properly apply the training in actual work conditions.
+Audit Evidence:
+- Examined training records and certificates for scaffolding crew
+- Reviewed Training Procedure and competency assessment requirements
+- Interviewed Safety Manager and Training Coordinator about training effectiveness evaluation
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0049 ===
+Language: th
+Industry: Food
+Source Type: record_review
+Process Area: Improvement
+
+Audit Finding:
+- ทบทวน Customer Complaint Log ไตรมาส 2-3/2567 พบข้อร้องเรียน 25 รายการ โดย 10 รายการเกี่ยวกับ "Foreign Material in Product" ทั้ง 10 รายการได้รับการวิเคราะห์สาเหตุด้วย Fishbone และกำหนด CAPA รวม 6 ข้อ แต่พบว่า 4 รายการไม่มีบันทึกการติดตาม Follow-up Action และ 3 รายการไม่มีการประเมิน Effectiveness ทั้งที่กำหนดให้ปิด CAPA ภายใน 60 วัน
+Audit Evidence:
+- ทบทวน Complaint Records และ Investigation Reports ไตรมาส 2-3/2567  
+- ตรวจสอบ CAPA Tracking Log และ Verification Records
+- สัมภาษณ์ QA Manager เกี่ยวกับกระบวนการติดตามและปิด CAPA
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0050 ===
+Language: en
+Industry: Electronics
+Source Type: document
+Process Area: Context
+
+Audit Finding:
+- Review of "Risk Assessment - Wave Soldering Process Line 4" dated February 20, 2024 shows annual review was completed as scheduled. However, in August 2024, the line was upgraded with a new nitrogen-atmosphere wave soldering system, which significantly affects solder joint quality, defect rates, and operational safety requirements. No updated risk assessment, HIRA, or process FMEA was documented following this major equipment change.
+Audit Evidence:
+- Examined Risk Register and HIRA documents for Wave Soldering Line 4
+- Reviewed MOC Form MOC-2024-118 and Equipment Installation Report from August 2024
+- Interviewed Manufacturing Engineering Manager about risk reassessment procedures
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0051 ===
+Language: th
+Industry: Software
+Source Type: process_observation
+Process Area: Operation
+
+Audit Finding:
+- จากการสังเกตการณ์กระบวนการ Code Review ใน Sprint 29 พบว่าจาก 18 Pull Requests ที่ merge เข้า main branch มีเพียง 11 PRs (61%) ที่มีการบันทึก Code Review Comments และ Approval อย่างครบถ้วน ส่วนอีก 7 PRs ถูก merge โดยไม่มีหลักฐานการ review จากอย่างน้อย 2 reviewers ตามที่ Development Process กำหนด นอกจากนี้ 3 PRs ที่มี Security Concerns ไม่มีการ review จาก Security Lead
+Audit Evidence:
+- ตรวจสอบ Pull Request Records และ Code Review History ใน GitHub ของ Sprint 29
+- ทบทวน Development Process Documentation และ Code Review Guidelines  
+- สัมภาษณ์ Tech Lead เกี่ยวกับกระบวนการ Code Review
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0052 ===
+Language: th
+Industry: Automotive
+Source Type: record_review
+Process Area: Support
+
+Audit Finding:
+- ทบทวนบันทึกการสอบเทียบเครื่องมือวัดในแผนก Metrology Lab ประจำเดือน ก.ย. 2567 พบเครื่องมือวัด 8 รายการ (จากทั้งหมด 35 รายการ) หมดอายุการสอบเทียบแล้ว ได้แก่ CMM Machine #1 (หมดอายุ 52 วัน), Height Gauge 3 ตัว (หมดอายุ 18-35 วัน), Surface Roughness Tester 2 ตัว (หมดอายุ 10-15 วัน), และ Hardness Tester 2 ตัว (หมดอายุ 8-12 วัน) ทั้งหมดยังใช้งานอยู่โดยไม่มีการติดป้าย "Do Not Use"
+Audit Evidence:
+- ตรวจสอบ Calibration Schedule และ Calibration Status Report เดือน ก.ย. 2567
+- สังเกตการณ์ป้ายสถานะบนเครื่องมือวัดและตรวจสอบการใช้งานจริง
+- สัมภาษณ์ Metrology Lab Manager เกี่ยวกับระบบการติดตามกำหนดสอบเทียบ
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0053 ===
+Language: en
+Industry: Healthcare
+Source Type: document
+Process Area: Planning
+
+Audit Finding:
+- Review of 35 surgical procedure planning records for September 2024 shows comprehensive documentation of pre-operative assessments, required instruments, and team assignments. However, 11 records (31%) lack contingency plans for potential complications such as unexpected bleeding, equipment failure, or extended procedure time. The Surgical Planning Protocol requires documented contingency planning for all high-risk procedures, particularly those involving elderly patients or complex cases.
+Audit Evidence:
+- Examined surgical planning documents and pre-operative checklists for September 2024
+- Reviewed Surgical Planning Protocol and risk assessment requirements
+- Interviewed surgical coordinator and anesthesiologist about planning procedures
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0054 ===
+Language: th
+Industry: Construction
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ตรวจสอบบันทึกการควบคุมกระบวนการเทคอนกรีต (Concrete Pouring Log) ของโครงสร้าง Building A ประจำเดือน ก.ย. 2567 จำนวน 28 pours พบว่า 9 pours (32%) ไม่มีการบันทึกค่า Slump Test, Air Content และ Concrete Temperature ครบทั้ง 3 จุดตรวจสอบก่อนการเท และ 5 pours ที่มีค่า Slump เกินเกณฑ์ไม่มีบันทึกการแก้ไขและการอนุมัติจาก Site Engineer ก่อนดำเนินการเท
+Audit Evidence:
+- ทบทวน Concrete Pouring Logs และ Field Test Reports เดือน ก.ย. 2567
+- ตรวจสอบ Concrete Quality Control Procedure และ Inspection Checklist
+- สัมภาษณ์ Site Engineer และ QC Inspector เกี่ยวกับขั้นตอนการควบคุม
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0055 ===
+Language: th
+Industry: Electronics
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ตรวจสอบบันทึกการปล่อยสินค้า (Final Inspection & Release Record) ของ PCB Assembly ประจำเดือน ก.ย. 2567 จำนวน 42 lots พบว่าทุก lot มีหลักฐานการทวนสอบตามเกณฑ์การยอมรับครบถ้วน ได้แก่ Functional Test Results (100% Pass), AOI Inspection Report, X-ray Inspection สำหรับ BGA Components, และ Electrical Test Data พร้อม QA Approval signature และตรงตาม Customer Specification ทุกประการ
+Audit Evidence:
+- ทบทวน Final Inspection Records และ Certificate of Conformance เดือน ก.ย. 2567
+- ตรวจสอบ Test Reports, Inspection Data และ Approval Signatures
+- สัมภาษณ์ QA Supervisor เกี่ยวกับกระบวนการอนุมัติปล่อยสินค้า
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0056 ===
+Language: en
+Industry: Food
+Source Type: process_observation
+Process Area: Operation
+
+Audit Finding:
+- Observation of the cold storage warehouse (Zone C, temperature 2-8°C) shows well-organized storage with clear zone designation by product type and expiration date. Product identification labels include product name, lot number, receiving date, and expiry date. FEFO (First Expire First Out) system is effectively implemented with color-coded labels by week. Clear segregation of Hold, Approved, and Rejected zones with floor marking and warning signs.
+Audit Evidence:
+- Observed Cold Storage Zone C and photographed storage system organization
+- Randomly inspected product labels and identification on 25 pallets
+- Interviewed warehouse supervisor about FEFO system and inventory management
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0057 ===
+Language: th
+Industry: Logistics
+Source Type: document
+Process Area: Context
+
+Audit Finding:
+- จากการทบทวนเอกสาร "Risk Assessment - Warehouse Fork Lift Operations Zone D" ฉบับลงวันที่ 5 มกราคม 2567 พบว่ามีการทบทวนตามแผนปีละครั้ง แต่ในเดือนสิงหาคม 2567 มีการเพิ่มรถ Fork Lift ขนาดใหญ่ 3 คัน ที่มีน้ำหนังยกสูงกว่าเดิม ซึ่งส่งผลต่อความปลอดภัย พื้นที่จัดเก็บ และการจราจรในคลัง แต่ไม่พบการทบทวนความเสี่ยงหรือ HIRA เพิ่มเติมหลังการเปลี่ยนแปลงนี้
+Audit Evidence:
+- ตรวจสอบ Risk Register และ HIRA Documents ของ Warehouse Zone D
+- ทบทวน MOC Form MOC-2024-103 และ Equipment Commissioning Report ส.ค. 2567
+- สัมภาษณ์ Warehouse Manager และ Safety Officer เกี่ยวกับการทบทวนความเสี่ยง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0058 ===
+Language: th
+Industry: Software
+Source Type: interview
+Process Area: Support
+
+Audit Finding:
+- จากการสัมภาษณ์ DevOps Engineer 3 คน พบว่าทั้ง 3 คนเข้าร่วมการอบรม "Kubernetes Administration & Security" เมื่อ 4 เดือนที่แล้ว มี Training Certificate ครบถ้วน แต่เมื่อสุ่มถามเกี่ยวกับการ configure RBAC (Role-Based Access Control) และ Security Context พบว่า 2 คนตอบไม่ชัดเจนและไม่สามารถอ้างอิงจาก Security Best Practice Documentation ได้อย่างถูกต้อง
+Audit Evidence:
+- สัมภาษณ์ DevOps Engineer 3 คนเกี่ยวกับความรู้และทักษะการบริหาร Kubernetes
+- ทบทวน Training Records และ Competency Matrix
+- ตรวจสอบ Security Best Practice Documents และความพร้อมใช้งาน
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0059 ===
+Language: en
+Industry: Automotive
+Source Type: kpi
+Process Area: Performance Evaluation
+
+Audit Finding:
+- Review of Paint Shop KPI Dashboard for Q2-Q3 2024 shows tracking of paint defect trends (Defect Rate: 4.8% → 6.2%) with clear identification of top 3 defect types: Orange Peel, Dust Contamination, and Uneven Coverage. A comprehensive 7-point improvement plan is established with specific actions, timelines, responsible persons, and target to reduce defect rate to below 3.5% by Q4 2024. Root cause analysis traces issues to spray gun maintenance and booth filtration.
+Audit Evidence:
+- Reviewed KPI Dashboard and Monthly Quality Reports for Q2-Q3 2024
+- Examined Quality Improvement Plans and Pareto Analysis charts
+- Interviewed Paint Shop Manager about analysis methodology and improvement strategy
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0060 ===
+Language: th
+Industry: Healthcare
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ทบทวนบันทึกการดูแลผู้ป่วยในหอผู้ป่วยศัลยกรรม (Surgical Ward) ประจำเดือน ก.ย. 2567 จำนวน 120 patient records พบว่า 18 records (15%) ไม่มีการบันทึก Post-operative Vital Signs ครบทุก 4 ชั่วโมงตามที่ Post-op Care Protocol กำหนด และ 7 records ที่มี Pain Score สูง (>7/10) ไม่มีบันทึกการแจ้งแพทย์และการดำเนินการจัดการอาการปวดทันที
+Audit Evidence:
+- ทบทวน Patient Care Records และ Post-op Monitoring Flowsheets เดือน ก.ย. 2567
+- ตรวจสอบ Post-operative Care Protocol และ Pain Management Guidelines
+- สัมภาษณ์ Head Nurse Surgical Ward เกี่ยวกับกระบวนการบันทึกและ escalation
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0061 ===
+Language: th
+Industry: Food
+Source Type: document
+Process Area: Support
+
+Audit Finding:
+- จากการตรวจเอกสารที่จุด Filling Station ของสายการผลิตนม UHT พบว่า "WI-FILL-025 การควบคุมกระบวนการบรรจุ UHT" ที่หน้างานเป็น Rev.8 วันที่ 20 เม.ย. 2567 แต่ระบบ DMS แสดง Rev.9 วันที่ 10 ต.ค. 2567 ซึ่งมีการปรับปรุงอุณหภูมิการบรรจุและความเร็วสายพาน พนักงานยืนยันว่ายังปฏิบัติตาม Rev.8 และ Line Supervisor ไม่ทราบว่ามีการแก้ไขเอกสาร นอกจากนี้เอกสารไม่มีตราประทับ "Controlled Copy"
+Audit Evidence:
+- ตรวจสอบเอกสาร WI-FILL-025 ณ Filling Station และเปรียบเทียบกับ DMS
+- สัมภาษณ์พนักงาน Operator 2 คนและ Line Supervisor
+- ทบทวน Document Distribution Log และ Training Records
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0062 ===
+Language: en
+Industry: Construction
+Source Type: document
+Process Area: Support
+
+Audit Finding:
+- Review of document control at structural steel fabrication workshop reveals that welding procedure specification WPS-SS-108 "GMAW for Structural Steel Connections" available at Welding Bay 4 is Rev.4 dated April 2024, while the Document Control system shows Rev.5 dated September 2024 as current. Rev.5 includes critical changes to welding parameters, preheat requirements, and post-weld inspection. The document lacks "Controlled Copy" stamp, and the welding supervisor confirmed no awareness of the revision.
+Audit Evidence:
+- Verified WPS-SS-108 at Welding Bay 4 against Document Control records
+- Interviewed welding supervisor and 2 welders about document awareness
+- Checked Document Master List and distribution records
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0063 ===
+Language: th
+Industry: Electronics
+Source Type: complaint
+Process Area: Improvement
+
+Audit Finding:
+- ทบทวน Customer Complaint & Return Log ไตรมาส 3/2567 พบข้อร้องเรียน 32 รายการ โดย 13 รายการเกี่ยวกับ "Solder Joint Defects" (Cold Solder, Insufficient Solder) ทั้ง 13 รายการได้รับการวิเคราะห์สาเหตุด้วย Why-Why Analysis และกำหนด CAPA รวม 8 ข้อ แต่พบว่า 5 รายการไม่มีบันทึกการติดตาม Follow-up Action และ 4 รายการไม่มีการ Verify Effectiveness ทั้งที่กำหนดให้ปิด CAPA ภายใน 90 วัน
+Audit Evidence:
+- ทบทวน Complaint Records และ Root Cause Analysis Reports ไตรมาส 3/2567
+- ตรวจสอบ CAPA Tracking System และ Closure Documentation
+- สัมภาษณ์ Quality Manager เกี่ยวกับกระบวนการติดตามและปิด CAPA
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0064 ===
+Language: th
+Industry: Logistics
+Source Type: interview
+Process Area: Support
+
+Audit Finding:
+- จากการสัมภาษณ์ Forklift Operator 5 คน พบว่าทั้ง 5 คนมีใบอนุญาตขับขี่รถยกและเข้าร่วมการอบรม "Safe Forklift Operation" เมื่อ 10 เดือนที่แล้ว มี Training Record ครบถ้วน แต่เมื่อสุ่มถามเกี่ยวกับขั้นตอน Pre-operation Inspection และการปฏิบัติในกรณีฉุกเฉิน พบว่า 3 คนตอบไม่ครบถ้วนและไม่สามารถอ้างอิงจาก Safety Operation Manual ได้อย่างถูกต้อง
+Audit Evidence:
+- สัมภาษณ์ Forklift Operator 5 คนเกี่ยวกับความรู้และทักษะการขับขี่ปลอดภัย
+- ทบทวน Training Records, License Certificates และ Competency Assessment Forms
+- ตรวจสอบ Forklift Safety Manual และความพร้อมใช้งาน ณ พื้นที่ปฏิบัติงาน
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0065 ===
+Language: en
+Industry: Software
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- Review of 35 production deployment records from Q3 2024 shows comprehensive pre-deployment verification including code review approval, testing completion, and security scan results. However, 12 records (34%) lack complete documentation of rollback procedures and post-deployment verification steps. 8 deployments show "Success" status without supporting evidence of smoke testing or health checks. The Deployment SOP requires full documentation of verification and rollback readiness.
+Audit Evidence:
+- Examined deployment records and release notes for Q3 2024
+- Reviewed Deployment SOP and verification checklist requirements
+- Interviewed DevOps Lead about deployment procedures and documentation
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0066 ===
+Language: th
+Industry: Automotive
+Source Type: process_observation
+Process Area: Operation
+
+Audit Finding:
+- จากการสังเกตการณ์กระบวนการประกอบชิ้นส่วน Suspension System ที่ Assembly Line 5 พบว่า 5 จาก 12 จุดประกอบที่สังเกต มีการบันทึก Torque Values ไม่ครบถ้วน โดยขาดค่า Torque สำหรับ Critical Bolts 1-2 ตัวต่อ assembly หรือไม่มีลายเซ็น Operator ทั้งที่ Work Instruction กำหนดให้บันทึกและเซ็นรับรองทุกจุด Critical Torque Points เพื่อ Traceability
+Audit Evidence:
+- สังเกตการณ์กระบวนการประกอบที่ Line 5 เป็นเวลา 3 ชั่วโมง
+- ตรวจสอบ Torque Verification Records จำนวน 12 assemblies ของกะเช้า
+- สัมภาษณ์ Assembly Operator และ Line Supervisor เกี่ยวกับขั้นตอนการบันทึก
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0067 ===
+Language: th
+Industry: Healthcare
+Source Type: document
+Process Area: Planning
+
+Audit Finding:
+- ตรวจสอบเอกสารการวางแผนการผ่าตัด (Surgical Planning Form) ของเดือน ก.ย. 2567 จำนวน 42 cases พบว่ามีการจัดทำแผนครบถ้วนในเรื่อง Pre-operative Assessment, Required Instruments, Team Assignment และ Anesthesia Plan แต่ 15 cases (36%) ขาดการจัดทำ Contingency Plan สำหรับภาวะแทรกซ้อนที่อาจเกิดขึ้น เช่น Excessive Bleeding, Equipment Failure, Extended Operation Time โดยเฉพาะในผู้ป่วยสูงอายุและ High-risk Cases
+Audit Evidence:
+- ทบทวน Surgical Planning Forms และ Pre-operative Checklists เดือน ก.ย. 2567
+- ตรวจสอบ Surgical Planning Protocol และ Risk Assessment Requirements
+- สัมภาษณ์ Surgical Coordinator เกี่ยวกับกระบวนการวางแผนและจัดการความเสี่ยง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0068 ===
+Language: en
+Industry: Food
+Source Type: record_review
+Process Area: Support
+
+Audit Finding:
+- Review of training records for HACCP Team members (12 personnel) reveals all attended "HACCP Principles and Implementation" training in May 2024, with complete attendance records and training certificates issued. However, post-training knowledge assessments are missing for 7 members, and there is no documentation of practical evaluation or effectiveness verification to confirm team members can properly identify CCPs and implement monitoring procedures in actual production conditions.
+Audit Evidence:
+- Examined training records and HACCP certificates for all 12 team members
+- Reviewed Training Procedure and competency verification requirements
+- Interviewed Quality Manager about training effectiveness evaluation methods
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0069 ===
+Language: th
+Industry: Construction
+Source Type: kpi
+Process Area: Performance Evaluation
+
+Audit Finding:
+- ทบทวนรายงาน KPI ของฝ่าย Concrete Works ไตรมาส 2-3/2567 พบว่ามีการติดตามแนวโน้ม Concrete Strength Non-conformance Rate (2.1% → 3.8%) พร้อมการระบุสาเหตุหลัก 3 อันดับแรกคือ Improper Curing, Incorrect Water-Cement Ratio และ Inadequate Compaction และมีแผนการปรับปรุงที่ชัดเจน 6 ข้อ พร้อมกำหนดผู้รับผิดชอบและระยะเวลา เป้าหมายลด NCR เหลือ <1.5% ภายใน Q4/2567
+Audit Evidence:
+- ตรวจสอบ KPI Dashboard และ Quality Performance Reports Q2-Q3/2567
+- ทบทวน Corrective Action Plans และ Root Cause Analysis Documents
+- สัมภาษณ์ QC Manager เกี่ยวกับการวิเคราะห์และกำหนดแผนปรับปรุง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0070 ===
+Language: th
+Industry: Electronics
+Source Type: process_observation
+Process Area: Operation
+
+Audit Finding:
+- จากการสังเกตการณ์พื้นที่ WIP (Work-In-Process) Storage ระหว่างสายการผลิต PCB Assembly Line 3 และ Line 4 พบการจัดวางที่เป็นระเบียบโดยแบ่งโซนตามสายการผลิตและสถานะชิ้นงาน มีป้ายระบุชื่อผลิตภัณฑ์, Work Order Number, Quantity และ Status (In-Process, On-Hold, Awaiting Inspection) ครบถ้วน มีการแบ่งโซน Approved, Hold และ Reject ด้วยเส้นสีและป้ายคำเตือนอย่างชัดเจน
+Audit Evidence:
+- สังเกตการณ์ WIP Storage Area และถ่ายภาพระบบการจัดเก็บ
+- สุ่มตรวจสอบป้ายและฉลากชิ้นงาน 20 รายการ
+- สัมภาษณ์ Production Supervisor เกี่ยวกับระบบการจัดการ WIP
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0071 ===
+Language: en
+Industry: Logistics
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- Review of 50 temperature-controlled shipment records from September 2024 shows comprehensive documentation of pre-shipment temperature verification, in-transit temperature monitoring via GPS tracking, and delivery confirmation with temperature logs. All 50 records include temperature data at 30-minute intervals and alerts for any deviations. However, 8 records (16%) show temperature excursions above acceptable range (+8°C to +10°C for 15-30 minutes) without documentation of corrective actions taken or product disposition decisions.
+Audit Evidence:
+- Examined shipment records and temperature monitoring logs for September 2024
+- Reviewed Cold Chain Management Procedure and temperature deviation handling requirements
+- Interviewed logistics coordinator about temperature excursion management
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0072 ===
+Language: th
+Industry: Software
+Source Type: record_review
+Process Area: Planning
+
+Audit Finding:
+- ตรวจสอบเอกสารการออกแบบและการเปลี่ยนแปลง Design Change Request DCR-2024-167 "การเพิ่มระบบ API Rate Limiting" พบว่ามีการอนุมัติครบถ้วนจาก Backend Lead, Security Architect และ Product Owner ตามลำดับ และมีเอกสาร Technical Design Document, Impact Analysis ที่ระบุผลกระทบต่อ Performance, Scalability และ Backward Compatibility พร้อม Test Strategy ที่ครอบคลุม Load Testing และ Security Testing
+Audit Evidence:
+- ตรวจสอบ DCR-2024-167 และเอกสารแนบทั้งหมด (TDD, Impact Analysis, Test Plan)
+- ทบทวน Technical Review Meeting Minutes วันที่ 25 กันยายน 2567
+- สัมภาษณ์ Backend Lead เกี่ยวกับกระบวนการ review และอนุมัติการเปลี่ยนแปลง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0073 ===
+Language: th
+Industry: Automotive
+Source Type: document
+Process Area: Context
+
+Audit Finding:
+- จากการทบทวนเอกสาร "Risk Assessment - Paint Shop Spray Booth 3" ฉบับลงวันที่ 18 มกราคม 2567 พบว่ามีการทบทวนตามแผนปีละครั้ง แต่ในเดือนกรกฎาคม 2567 มีการเปลี่ยนระบบ Paint Supply ใหม่ที่เป็น High Volume Low Pressure (HVLP) ซึ่งส่งผลกระทบต่อคุณภาพการเคลือบ ความปลอดภัย และการปล่อย VOCs แต่ไม่พบการทบทวน Risk Assessment หรือ HIRA เพิ่มเติมหลังการเปลี่ยนแปลงนี้
+Audit Evidence:
+- ตรวจสอบ Risk Register และ HIRA Documents ของ Paint Shop Booth 3
+- ทบทวน MOC Form MOC-2024-108 และ System Commissioning Report ก.ค. 2567
+- สัมภาษณ์ Paint Shop Manager และ EHS Officer เกี่ยวกับการทบทวนความเสี่ยง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0074 ===
+Language: en
+Industry: Healthcare
+Source Type: complaint
+Process Area: Improvement
+
+Audit Finding:
+- Review of Patient Complaint Log for Q3 2024 identified 27 complaints, with 11 related to "Medication Dispensing Errors" (wrong dosage, wrong medication, or wrong patient). All 11 cases received root cause analysis using 5 Whys and CAPA was defined. However, 5 cases lack documented follow-up of corrective actions implementation, and 3 cases have no effectiveness verification to confirm the CAPA prevented recurrence, despite the requirement to close CAPA within 45 days.
+Audit Evidence:
+- Reviewed Patient Complaint Records and RCA Reports for Q3 2024
+- Examined CAPA Tracking System and closure documentation
+- Interviewed Pharmacy Manager about CAPA follow-up and verification procedures
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0075 ===
+Language: th
+Industry: Construction
+Source Type: record_review
+Process Area: Support
+
+Audit Finding:
+- ทบทวนบันทึกการฝึกอบรม "Confined Space Entry Safety" สำหรับพนักงานก่อสร้าง 10 คน พบว่าทั้ง 10 คนเข้าร่วมการอบรมเมื่อเดือน มิ.ย. 2567 มี Attendance Record และ Training Certificate ครบถ้วน แต่ไม่พบการประเมินความรู้หลังการอบรม (Post-training Test) สำหรับ 6 คน และไม่มีบันทึกการประเมินทักษะปฏิบัติจริง (Practical Assessment) เพื่อยืนยันว่าสามารถปฏิบัติงานได้อย่างปลอดภัย
+Audit Evidence:
+- ทบทวน Training Records และ Certification Documents
+- ตรวจสอบ Training Procedure และ Competency Assessment Requirements
+- สัมภาษณ์ Safety Manager เกี่ยวกับกระบวนการประเมินผลการฝึกอบรม
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0076 ===
+Language: th
+Industry: Food
+Source Type: interview
+Process Area: Leadership
+
+Audit Finding:
+- จากการสัมภาษณ์พนักงานใหม่ 5 คน (อายุงาน 1-4 เดือน) ในแผนก Production พบว่าทั้ง 5 คนสามารถอธิบาย Quality Policy "Safe Food, Quality First, Customer Satisfaction" ได้ และมีบันทึกการเข้าร่วม New Employee Orientation ครบถ้วน อย่างไรก็ตาม เมื่อถามเกี่ยวกับการนำ Quality Policy ไปประยุกต์ใช้ในงานประจำวัน พบว่าเพียง 2 คนเท่านั้นที่สามารถอธิบายได้ชัดเจนว่าเชื่อมโยงกับหน้าที่ของตนอย่างไร
+Audit Evidence:
+- สัมภาษณ์พนักงานใหม่ 5 คนเกี่ยวกับความเข้าใจและการประยุกต์ใช้ Quality Policy
+- ทบทวน New Employee Orientation Records และ Sign-in Sheets
+- ตรวจสอบ Quality Policy Communication Materials ที่แผนก Production
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0077 ===
+Language: en
+Industry: Electronics
+Source Type: document
+Process Area: Planning
+
+Audit Finding:
+- Review of Product Design Change Request PDCR-2024-143 "Modification to Power Supply Circuit for LED Driver Module" shows comprehensive documentation including circuit design updates, component specification changes, impact analysis on EMI/EMC performance, thermal management implications, and verification test plan covering electrical safety and reliability testing. All required approvals from Hardware Engineering, Compliance Engineering, and Quality Engineering are documented with electronic signatures. Implementation schedule and resource allocation are clearly defined with stakeholder agreement.
+Audit Evidence:
+- Examined PDCR-2024-143 complete documentation package
+- Reviewed Engineering Change Review Board meeting minutes dated October 8, 2024
+- Interviewed Hardware Design Engineer about change control and verification process
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0078 ===
+Language: th
+Industry: Logistics
+Source Type: kpi
+Process Area: Performance Evaluation
+
+Audit Finding:
+- ทบทวนรายงาน KPI ของแผนก Warehouse Operations ไตรมาส 2-3/2567 พบว่ามีการติดตามแนวโน้ม Order Picking Accuracy (97.5% → 95.8%) พร้อมการระบุสาเหตุหลัก 3 อันดับแรกคือ Wrong Item Picked, Wrong Quantity และ Mislabeling และมีแผนการปรับปรุงที่ชัดเจน 5 ข้อ รวมถึงการนำ Barcode Scanning System มาใช้ กำหนดผู้รับผิดชอบและระยะเวลา เป้าหมายยกระดับ Accuracy กลับไปที่ 99% ภายใน Q4/2567
+Audit Evidence:
+- ตรวจสอบ KPI Dashboard และ Performance Analysis Reports Q2-Q3/2567
+- ทบทวน Quality Improvement Action Plans และ Pareto Charts
+- สัมภาษณ์ Warehouse Manager เกี่ยวกับการวิเคราะห์และกำหนดแผนปรับปรุง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0079 ===
+Language: th
+Industry: Software
+Source Type: process_observation
+Process Area: Operation
+
+Audit Finding:
+- จากการสังเกตการณ์กระบวนการ Deployment ไปยัง Production Environment ใน Sprint 30 พบว่าจาก 8 deployments ที่ดำเนินการ มีเพียง 5 deployments (63%) ที่มีการบันทึก Pre-deployment Verification Steps และ Rollback Readiness ครบถ้วน ส่วนอีก 3 deployments แสดงสถานะ "Deployment Success" แต่ไม่มีหลักฐานการทำ Smoke Testing หรือ Health Checks หลัง Deploy ตามที่ Deployment SOP กำหนด
+Audit Evidence:
+- ตรวจสอบ Deployment Records และ Release Notes ของ Sprint 30 ใน CI/CD System
+- ทบทวน Deployment Standard Operating Procedure และ Checklist Requirements
+- สัมภาษณ์ DevOps Lead เกี่ยวกับขั้นตอนการ deployment และการบันทึก
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0080 ===
+Language: en
+Industry: Automotive
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- Review of 40 engine assembly final release records from September 2024 shows comprehensive verification against acceptance criteria prior to shipment. Each record includes 100% functional testing, dimensional inspection data, torque verification for all critical joints, leak testing results, and dyno test reports. All records have QA Engineer approval signatures and meet customer technical specifications. Certificate of Conformance (CoC) is issued for each batch with complete traceability.
+Audit Evidence:
+- Reviewed final release records and Certificates of Conformance for September 2024
+- Examined test reports, inspection data, and approval documentation
+- Interviewed QA Engineer about release authorization process and criteria verification
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0081 ===
+Language: th
+Industry: Healthcare
+Source Type: document
+Process Area: Context
+
+Audit Finding:
+- จากการทบทวนเอกสาร "Risk Assessment - Central Sterile Supply Department (CSSD)" ฉบับลงวันที่ 8 กุมภาพันธ์ 2567 พบว่ามีการทบทวนตามแผนปีละครั้ง แต่ในเดือนสิงหาคม 2567 มีการติดตั้งเครื่อง Steam Sterilizer รุ่นใหม่ที่มี Capacity สูงกว่าเดิมและระบบ Automated Monitoring ซึ่งส่งผลกระทบต่อ Sterilization Cycle, Validation Requirements และ Process Control แต่ไม่พบการทบทวน Risk Assessment เพิ่มเติมหลังการเปลี่ยนแปลงนี้
+Audit Evidence:
+- ตรวจสอบ Risk Register และ FMEA Documents ของ CSSD
+- ทบทวน MOC Form MOC-2024-092 และ Equipment Validation Report ส.ค. 2567
+- สัมภาษณ์ CSSD Manager และ Infection Control Officer เกี่ยวกับการทบทวนความเสี่ยง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0082 ===
+Language: en
+Industry: Construction
+Source Type: document
+Process Area: Context
+
+Audit Finding:
+- Review of "Risk Assessment - High-rise Building Facade Installation Phase 3" dated January 25, 2024 shows annual review was completed on schedule. However, in August 2024, the project implemented a new modular facade panel system to replace the originally planned curtain wall system due to supply chain issues. This change significantly impacts installation methodology, load calculations, weather protection requirements, and worker safety protocols. No updated risk assessment or HIRA was documented following this major design and methodology change.
+Audit Evidence:
+- Examined Risk Register and HIRA documents for facade installation activities
+- Reviewed Design Change Notice DCN-2024-089 and Engineering Review dated August 2024
+- Interviewed Project Manager and Safety Engineer about risk reassessment procedures
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0083 ===
+Language: th
+Industry: Logistics
+Source Type: interview
+Process Area: Leadership
+
+Audit Finding:
+- จากการสัมภาษณ์พนักงาน Warehouse 4 คน (อายุงาน 3-8 เดือน) พบว่าทั้ง 4 คนสามารถอธิบาย Quality Policy "On-Time Delivery, Damage-Free, Customer First" ได้ และมีบันทึกการเข้าร่วม Employee Orientation ครบถ้วน แต่เมื่อถามเกี่ยวกับการนำ Quality Policy ไปปรับใช้ในการทำงานจริง พบว่าเพียง 1 คนเท่านั้นที่สามารถอธิบายได้ชัดเจนว่าเชื่อมโยงกับหน้าที่รับผิดชอบของตนอย่างไร
+Audit Evidence:
+- สัมภาษณ์พนักงาน Warehouse 4 คนเกี่ยวกับความเข้าใจ Quality Policy
+- ทบทวน Employee Orientation Records และ Training Attendance Sheets
+- ตรวจสอบ Quality Policy Posters และ Communication Materials ที่ Warehouse
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0084 ===
+Language: th
+Industry: Food
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ตรวจสอบ Batch Production Records ของสายการผลิตน้ำผลไม้ 100% เดือน ก.ย. 2567 จำนวน 68 batches พบว่า 19 batches (28%) ไม่มีการบันทึกค่า pH, Brix และ Temperature ในกระบวนการ Mixing ครบทั้ง 3 จุดตรวจสอบที่เป็น Critical Control Points ตาม HACCP Plan และ 7 batches ที่มีค่า Brix ต่ำกว่าเกณฑ์ไม่มีบันทึกการแก้ไขและอนุมัติจาก Production Manager ก่อนดำเนินการต่อ
+Audit Evidence:
+- ทบทวน Batch Records และ CCP Monitoring Charts เดือน ก.ย. 2567
+- ตรวจสอบ HACCP Plan และ Production Control Procedure
+- สัมภาษณ์ Production Supervisor และ QA Supervisor เกี่ยวกับการควบคุม CCP
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0085 ===
+Language: th
+Industry: Construction
+Source Type: interview
+Process Area: Support
+
+Audit Finding:
+- จากการสัมภาษณ์ Construction Worker 4 คน ที่ทำงานด้าน Reinforcement Steel พบว่าทั้ง 4 คนเข้าร่วมการอบรม "Structural Steel Work Safety and Quality" เมื่อ 7 เดือนที่แล้ว มี Training Certificate ครบถ้วน แต่เมื่อสุ่มถามเกี่ยวกับขั้นตอนการตรวจสอบ Concrete Cover และการผูก Rebar Lap Splice ตาม Structural Drawing พบว่า 2 คนตอบไม่ถูกต้องและไม่สามารถอ้างอิงจาก Work Instruction ได้อย่างชัดเจน
+Audit Evidence:
+- สัมภาษณ์ Construction Worker 4 คนเกี่ยวกับความรู้และทักษะการทำงาน
+- ทบทวน Training Records และ Skill Assessment Forms
+- ตรวจสอบ Work Instructions และความพร้อมใช้งาน ณ จุดปฏิบัติงาน
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0086 ===
+Language: th
+Industry: Automotive
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ทบทวนการควบคุมของผู้ให้บริการชิ้นส่วน (Tier 1 Supplier) Heat Treatment Service 2 ราย พบว่ามีการประเมินผลประจำปี 2567 ครบทั้ง 2 ราย มีรายงานผลการประเมินและ Supplier Score Card พร้อม CAR สำหรับข้อบกพร่อง 4 รายการที่พบ (Hardness Deviation, Late Delivery) มีการติดตามผลการแก้ไขและ On-site Verification จนปิด CAR เรียบร้อย นอกจากนี้มี Monthly Performance Review และการ monitoring Delivery Performance, Quality PPM real-time
+Audit Evidence:
+- ตรวจสอบ Supplier Evaluation Reports และ Monthly Scorecards ปี 2567
+- ทบทวน CAR และ Verification Records ของผู้ให้บริการทั้ง 2 ราย
+- สัมภาษณ์ Supplier Quality Engineer เกี่ยวกับการควบคุมและติดตามผู้ให้บริการ
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0087 ===
+Language: th
+Industry: Electronics
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ทบทวนการควบคุมของผู้ให้บริการ PCB Manufacturing 3 ราย พบว่ามีการประเมินผลประจำปี 2567 ครบทั้ง 3 ราย มีรายงานผลการประเมินและ Supplier Performance Report พร้อม SCAR (Supplier Corrective Action Request) สำหรับข้อบกพร่อง 6 รายการที่พบ (Copper Thickness Deviation, Solder Mask Defect) มีการติดตามและ Verification จนปิด SCAR เรียบร้อยทุกรายการ นอกจากนี้มีการ monitor DPPM และ On-time Delivery Rate แบบ real-time
+Audit Evidence:
+- ตรวจสอบ Supplier Evaluation Reports และ Quarterly Performance Reports ปี 2567
+- ทบทวน SCAR และ Closure Records ของผู้ให้บริการทั้ง 3 ราย
+- สัมภาษณ์ Supplier Quality Manager เกี่ยวกับกระบวนการควบคุมผู้ให้บริการ
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0088 ===
+Language: th
+Industry: Food
+Source Type: document
+Process Area: Support
+
+Audit Finding:
+- จากการตรวจเอกสารที่จุด Packaging Line 4 พบว่า "SOP-PKG-042 การควบคุมการบรรจุ Pouch" ที่หน้างานเป็น Rev.6 วันที่ 5 พ.ค. 2567 แต่ระบบ Document Control แสดง Rev.7 วันที่ 18 ต.ค. 2567 ซึ่งมีการปรับปรุงขั้นตอนการตรวจสอบ Seal Integrity และ Modified Atmosphere Packaging parameters พนักงานยืนยันว่ายังปฏิบัติตาม Rev.6 และ Packaging Supervisor ไม่ทราบว่ามีการแก้ไขเอกสาร เอกสารที่พบไม่มีตราประทับ "Controlled Copy"
+Audit Evidence:
+- ตรวจสอบเอกสาร SOP-PKG-042 ณ Packaging Line 4 และเปรียบเทียบกับระบบ Document Control
+- สัมภาษณ์พนักงาน Packaging 2 คนและ Packaging Supervisor
+- ทบทวน Document Master List และ Distribution Records
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0089 ===
+Language: th
+Industry: Automotive
+Source Type: interview
+Process Area: Leadership
+
+Audit Finding:
+- จากการสัมภาษณ์พนักงานใหม่ 6 คน (อายุงาน 1-3 เดือน) ในแผนก Quality Assurance พบว่าทั้ง 6 คนสามารถอธิบาย Quality Policy "Zero Defect, Customer Delight, Continuous Improvement" ได้ และมีบันทึกการเข้าร่วม New Hire Orientation ครบถ้วน แต่เมื่อถามเกี่ยวกับการนำ Quality Policy ไปประยุกต์ใช้ในงานประจำวัน พบว่าเพียง 2 คนเท่านั้นที่สามารถอธิบายได้ว่าเชื่อมโยงกับ Quality Objectives ของแผนกและบทบาทของตนเองอย่างไร
+Audit Evidence:
+- สัมภาษณ์พนักงานใหม่ 6 คนเกี่ยวกับความเข้าใจและการปรับใช้ Quality Policy
+- ทบทวน New Hire Orientation Records และ Acknowledgment Forms
+- ตรวจสอบ Quality Policy Display Board และ Communication Materials ที่แผนก QA
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0090 ===
+Language: th
+Industry: Electronics
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ทบทวนการควบคุมของผู้ให้บริการ Component Supplier (Capacitors, Resistors) 4 ราย พบว่ามีการประเมินผลประจำปี 2567 ครบทั้ง 4 ราย มีรายงานผลการประเมินและ Supplier Score Card พร้อม SCAR สำหรับข้อบกพร่อง 8 รายการที่พบ (Out of Spec Components, Wrong Packaging) มีการติดตามผลและ 8D Report Verification จนปิด SCAR เรียบร้อย นอกจากนี้มี Quarterly Business Review และ monitoring DPPM, On-time Delivery, Quality Response Time แบบ real-time
+Audit Evidence:
+- ตรวจสอบ Supplier Evaluation Reports และ Quarterly Reviews ปี 2567
+- ทบทวน SCAR และ 8D Reports ของผู้ให้บริการทั้ง 4 ราย
+- สัมภาษณ์ Procurement Manager เกี่ยวกับกระบวนการควบคุมและพัฒนาผู้ให้บริการ
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0091 ===
+Language: th
+Industry: Food
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ตรวจสอบ Processing Control Records ของสายการผลิตขนมปัง เดือน ก.ย. 2567 จำนวน 85 batches พบว่า 24 batches (28%) ไม่มีการบันทึกอุณหภูมิเตาอบครบทั้ง 3 Zone (Top, Middle, Bottom) และเวลาอบที่จุดควบคุมวิกฤติ (CCP) ตาม HACCP Plan และ 9 batches ที่มีอุณหภูมิ Top Zone ต่ำกว่าเกณฑ์ไม่มีบันทึกการแก้ไขและการอนุมัติจาก Shift Supervisor ก่อนปล่อยผลิตภัณฑ์
+Audit Evidence:
+- ทบทวน Batch Records และ CCP Monitoring Logs เดือน ก.ย. 2567
+- ตรวจสอบ HACCP Plan และ Baking Process Control Procedure
+- สัมภาษณ์ Production Manager และ QA Supervisor เกี่ยวกับการควบคุม CCP
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0092 ===
+Language: en
+Industry: Electronics
+Source Type: record_review
+Process Area: Support
+
+Audit Finding:
+- Review of calibration records for test and measurement equipment in Quality Lab for September 2024 reveals 7 out of 32 instruments are past their calibration due dates: Oscilloscope #3 (overdue 41 days), Multimeter #7 and #9 (overdue 25 and 18 days), Power Supply units #4, #6 (overdue 12 and 16 days), Function Generator #2 (overdue 8 days), and LCR Meter #5 (overdue 10 days). All equipment continues to be used for product testing without "Out of Cal" labels or documented alternative verification methods.
+Audit Evidence:
+- Examined Calibration Schedule and Certificate Registry for all test equipment
+- Observed calibration status tags on equipment and verified against tracking system
+- Interviewed Quality Lab Manager about calibration tracking and overdue management
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0093 ===
+Language: en
+Industry: Construction
+Source Type: document
+Process Area: Context
+
+Audit Finding:
+- Review of "Risk Assessment - Excavation and Foundation Work for Phase 2" dated February 10, 2024 shows annual risk review was conducted on schedule. However, in September 2024, the excavation methodology was changed from conventional sloping to shoring system due to space constraints and adjacent building stability concerns. This change significantly impacts soil stability risks, worker safety, shoring design requirements, and excavation timeline. No updated risk assessment, HIRA, or site-specific safety plan was documented following this critical methodology change.
+Audit Evidence:
+- Examined Risk Register and HIRA documents for excavation activities Phase 2
+- Reviewed Method Statement Revision MSR-2024-076 dated September 2024
+- Interviewed Site Engineer and Safety Supervisor about risk reassessment procedures
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0094 ===
+Language: th
+Industry: Automotive
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ตรวจสอบบันทึกการปล่อยสินค้า (Product Release Record) ของชิ้นส่วน Brake Caliper Assembly ประจำเดือน ก.ย. 2567 จำนวน 48 lots พบว่าทุก lot มีหลักฐานการทวนสอบตามเกณฑ์การยอมรับครบถ้วน ได้แก่ Dimensional Inspection 100%, Functional Test (Pressure Test, Leak Test), Surface Treatment Verification, และ Material Certificate จาก Lab นอกจากนี้ทุก lot มีลายเซ็นอนุมัติจาก QA Manager และ Certificate of Analysis ที่ตรงตาม Customer Specification ทุกรายการ
+Audit Evidence:
+- ทบทวน Product Release Records และ Certificate of Analysis เดือน ก.ย. 2567
+- ตรวจสอบ Inspection Data, Test Reports และ Material Certificates
+- สัมภาษณ์ QA Manager เกี่ยวกับกระบวนการอนุมัติปล่อยสินค้าและ traceability
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0095 ===
+Language: th
+Industry: Food
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ตรวจสอบ Quality Control Records ของกระบวนการผลิตน้ำดื่มบรรจุขวด เดือน ก.ย. 2567 จำนวน 95 batches พบว่า 26 batches (27%) ไม่มีการบันทึกค่า Turbidity, pH และ Chlorine Residual ครบทั้ง 3 จุดตรวจสอบตาม GMP และ Quality Specification และ 10 batches ที่มีค่า Chlorine Residual สูงกว่าเกณฑ์ไม่มีบันทึกการแก้ไขและการอนุมัติจาก QC Supervisor ก่อนปล่อยสินค้า
+Audit Evidence:
+- ทบทวน QC Test Records และ Process Control Charts เดือน ก.ย. 2567
+- ตรวจสอบ GMP Manual และ Water Quality Control Procedure
+- สัมภาษณ์ QC Manager และ Production Supervisor เกี่ยวกับการควบคุมคุณภาพน้ำ
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0096 ===
+Language: th
+Industry: Healthcare
+Source Type: process_observation
+Process Area: Operation
+
+Audit Finding:
+- จากการสังเกตการณ์พื้นที่ห้องเก็บยา Central Pharmacy พบการจัดเก็บที่เป็นระเบียบโดยแบ่งโซนตามประเภทยา (Antibiotic, Cardiovascular, Analgesic, etc.) มีป้ายระบุชื่อยา, Strength, Lot Number, Expiry Date และ Storage Condition ครบถ้วน ระบบ FEFO (First Expire First Out) ทำงานได้ดีโดยมีการจัดเรียงตามวันหมดอายุ มีการแบ่งโซน Quarantine, Available และ Expired อย่างชัดเจนด้วยเส้นสีและป้ายคำเตือน
+Audit Evidence:
+- สังเกตการณ์ Central Pharmacy Storage Area และถ่ายภาพระบบการจัดเก็บ
+- สุ่มตรวจสอบป้ายและฉลากยา 30 รายการ
+- สัมภาษณ์เภสัชกรผู้รับผิดชอบเกี่ยวกับระบบ FEFO และการจัดการยา
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0097 ===
+Language: th
+Industry: Software
+Source Type: interview
+Process Area: Leadership
+
+Audit Finding:
+- จากการสัมภาษณ์ Software Developer 5 คน (อายุงาน 2-4 เดือน) พบว่าทั้ง 5 คนสามารถอธิบาย Quality Policy "Code Excellence, User-Centric, Innovation with Integrity" ได้ และมีบันทึกการเข้าร่วม Developer Onboarding Program ครบถ้วน แต่เมื่อถามเกี่ยวกับการนำ Quality Policy ไปประยุกต์ใช้ในการ coding และ code review พบว่าเพียง 1 คนเท่านั้นที่อธิบายได้ชัดเจนว่าเชื่อมโยงกับการทำงานประจำวันอย่างไร
+Audit Evidence:
+- สัมภาษณ์ Developer 5 คนเกี่ยวกับความเข้าใจและการปรับใช้ Quality Policy
+- ทบทวน Onboarding Program Records และ Training Completion Certificates
+- ตรวจสอบ Quality Policy Posters และ Development Guidelines documentation
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0098 ===
+Language: th
+Industry: Automotive
+Source Type: record_review
+Process Area: Operation
+
+Audit Finding:
+- ทบทวนการควบคุมของผู้ให้บริการ Surface Treatment (Electroplating) 2 ราย พบว่ามีการประเมินผลประจำปี 2567 ครบทั้ง 2 ราย มีรายงานผลการประเมินและ Supplier Performance Dashboard พร้อม CAR สำหรับข้อบกพร่อง 5 รายการที่พบ (Coating Thickness Variation, Surface Defects) มีการติดตามผลการแก้ไขและ Process Audit Verification จนปิด CAR เรียบร้อยทุกรายการ นอกจากนี้มีการ monitor Plating Thickness Data, DPPM และ Delivery Performance แบบ real-time ผ่าน Supplier Portal
+Audit Evidence:
+- ตรวจสอบ Supplier Evaluation Reports และ Performance Dashboards ปี 2567
+- ทบทวน CAR และ Process Audit Reports ของผู้ให้บริการทั้ง 2 ราย
+- สัมภาษณ์ SQE (Supplier Quality Engineer) เกี่ยวกับกระบวนการควบคุมผู้ให้บริการ
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0099 ===
+Language: th
+Industry: Electronics
+Source Type: document
+Process Area: Context
+
+Audit Finding:
+- จากการทบทวนเอกสาร "Risk Assessment - Automated PCB Assembly Line 6" ฉบับลงวันที่ 12 กุมภาพันธ์ 2567 พบว่ามีการทบทวนตามแผนปีละครั้ง แต่ในเดือนกันยายน 2567 มีการติดตั้ง Collaborative Robot (Cobot) สำหรับ Component Placement ใหม่ที่ทำงานร่วมกับพนักงาน ซึ่งส่งผลกระทบต่อความปลอดภัย กระบวนการผลิต และคุณภาพผลิตภัณฑ์ แต่ไม่พบการทบทวน Risk Assessment หรือ HIRA เพิ่มเติมหลังการเปลี่ยนแปลงนี้
+Audit Evidence:
+- ตรวจสอบ Risk Register และ HIRA Documents ของ Assembly Line 6
+- ทบทวน MOC Form MOC-2024-125 และ Robot Installation & Commissioning Report ก.ย. 2567
+- สัมภาษณ์ Manufacturing Engineering Manager และ Safety Officer เกี่ยวกับการทบทวนความเสี่ยง
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.
+
+=== CASE CLAUSE-EVAL-0100 ===
+Language: en
+Industry: Food
+Source Type: record_review
+Process Area: Support
+
+Audit Finding:
+- Review of calibration records for food processing equipment and measuring instruments in Production Department for September 2024 reveals 6 out of 28 instruments are past their calibration due dates: pH Meter #2 and #4 (overdue 35 and 22 days), Refractometer #3 (overdue 18 days), Metal Detector #1 (overdue 42 days), Temperature Probe #5 and #7 (overdue 12 and 15 days). All equipment continues to be used in production and CCP monitoring without "Out of Calibration" labels or alternative verification procedures documented.
+Audit Evidence:
+- Examined Calibration Registry and Calibration Certificates for all production instruments
+- Observed calibration status labels on equipment at production floor
+- Interviewed Production Manager and QA Manager about calibration management system
+
+Instruction: Predict the ISO 9001:2015 clause most relevant to this case.

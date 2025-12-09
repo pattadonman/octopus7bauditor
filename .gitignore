@@ -1,0 +1,52 @@
+# --------------------
+# Python cache
+# --------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# venv
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# --------------------
+# Models / Large files
+# --------------------
+model/
+*.bin
+*.gguf
+*.pt
+*.pth
+*.safetensors
+
+# --------------------
+# llama.cpp build artifacts
+# --------------------
+llama.cpp/build/
+llama.cpp/*.o
+llama.cpp/*.a
+llama.cpp/*.dll
+llama.cpp/*.exe
+
+# --------------------
+# Neo4j DB / data
+# --------------------
+ISO-9001-2015-neo4j-DB/
+
+# --------------------
+# Logs / temp
+# --------------------
+*.log
+*.tmp
+
+# --------------------
+# IDE / OS
+# --------------------
+.vscode/
+.DS_Store
+Thumbs.db
